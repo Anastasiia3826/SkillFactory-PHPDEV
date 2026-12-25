@@ -1,5 +1,8 @@
 # **Инструкция по работе с GIT** 2022
 
+- Last updated: 2026-12-25
+- Revision: 1.0
+
 ### ***License***:  [MIT](./license.md)
 
 ---
